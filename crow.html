@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>crow</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+	<meta name="keywords" content="키워드1, 키워드2">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<style>
+
+
+/* 화면 전체 */
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: black;
+}
+
+/* 중앙 박스 */
+.stage {
+    width: auto;
+    height: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+}
+
+/* 이미지가 들어가는 영역 */
+.crow {
+    position: relative;
+    width: auto;
+    height: auto;
+    overflow: hidden;
+}
+
+/* 이미지 */
+.background {
+    display: block;
+    max-width: 500px;
+    max-height: 800px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* 대화창 */
+.dialog {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+
+    max-width: 150px;
+    padding: 20px;
+
+    background-color: #e9e5d9;
+    border: 2px solid #333;
+}
+
+/* 대화문 아래 간격 */
+.look {
+    margin-bottom: 25px;
+}
+
+/* 선택지 사이 간격 */
+.choice-container {
+    display: flex;
+    gap: 20px;
+}
+
+	</style>
+</head>
+<body>
+
+<div class="stage">
+
+<div class="crow">
+	<div class="dialog">
+		<div class="look">Mmm, smells good. Should I go in?</div>
+		<div class="choice-container">
+			<a href=""> Go Back </a>
+			<a href=""> Go Inside </a>
+		</div>
+	</div>
+	<img
+	src="https://d2w9rnfcy7mm78.cloudfront.net/53909358/original_5fa23e9a24d458b6055a1857c82e8417.jpg?1796540820?bc=0.jpg"
+	class="background"
+	alt="crow">
+	
+</div>
+</div>
+
+</body>
+</html>
